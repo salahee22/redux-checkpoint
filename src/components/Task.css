@@ -1,0 +1,132 @@
+.task-card {
+  background: #fff;
+  border: 1.5px solid #dde1e9;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  transition: border-color 0.2s;
+}
+
+.task-card:hover {
+  border-color: #b8bfcf;
+}
+
+.task-card--done {
+  background: #f9fafb;
+  border-color: #e9ecf0;
+}
+
+.task-card__view {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.task-card__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-card__desc {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+  word-break: break-word;
+}
+
+.task-card__desc--done {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.task-card__status {
+  font-size: 0.78rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.task-card__status--done {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.task-card__status--todo {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.task-card__actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.task-card__btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.task-card__btn--toggle {
+  background: #fef9c3;
+  color: #713f12;
+}
+
+.task-card__btn--toggle:hover {
+  background: #fef08a;
+}
+
+.task-card__btn--edit {
+  background: #ede9fe;
+  color: #4c1d95;
+}
+
+.task-card__btn--edit:hover {
+  background: #ddd6fe;
+}
+
+.task-card__edit {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-card__edit-input {
+  padding: 10px 14px;
+  border: 1.5px solid #4f46e5;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  color: #1a1a2e;
+}
+
+.task-card__edit-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-card__btn--save {
+  background: #4f46e5;
+  color: #fff;
+}
+
+.task-card__btn--save:hover {
+  background: #4338ca;
+}
+
+.task-card__btn--cancel {
+  background: #f1f5f9;
+  color: #475569;
+  border: 1px solid #dde1e9;
+}
+
+.task-card__btn--cancel:hover {
+  background: #e2e8f0;
+}
